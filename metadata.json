@@ -1,0 +1,6 @@
+{
+  "name": "6G Studio — Logos",
+  "description": "Logos projects by 6G Studio, branding and social media design between Paris and Seoul.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
